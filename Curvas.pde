@@ -5,7 +5,7 @@ void setup() {
 
 void draw() {
   
-  int cant = 5;
+  int cant = 10;
   float sepx = width / cant; 
   float sepy = height / cant;
 
